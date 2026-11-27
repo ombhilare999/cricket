@@ -1,0 +1,218 @@
+{
+ "id": "lakeshore-pasted-2026-11-26-trutalk-dharundar",
+ "matchId": null,
+ "clubId": null,
+ "league": "LakeshoreCricketLeague",
+ "tournament": "lakeshore",
+ "scorecardUrl": null,
+ "parsedAt": "2026-11-27T15:42:08.880Z",
+ "source": "pasted",
+ "title": "True Blue Falcons vs Trutalk Dharundar | T12 LCL Winter Season 2026-27 - Maple Division",
+ "date": "2026-11-26",
+ "teams": [
+  "True Blue Falcons",
+  "Trutalk Dharundar"
+ ],
+ "opponent": "Trutalk Dharundar",
+ "result": "Trutalk Dharundar won by 5 Wickets",
+ "notes": [
+  "Added by pasting the scorecard text (no cricclubs.com link available); not downloaded or auto-verified against the live page."
+ ],
+ "players": [
+  {
+   "name": "Chirag Sethi",
+   "playerId": "chirag-sethi",
+   "batted": true,
+   "bowled": false,
+   "bat": {
+    "pos": 1,
+    "runs": 8,
+    "balls": 14,
+    "fours": 0,
+    "sixes": 0,
+    "notOut": false,
+    "dismissal": "b Jishnu S"
+   }
+  },
+  {
+   "name": "Dhruv Sardana",
+   "playerId": "dhruv-sardana",
+   "batted": true,
+   "bowled": false,
+   "bat": {
+    "pos": 2,
+    "runs": 2,
+    "balls": 13,
+    "fours": 0,
+    "sixes": 0,
+    "notOut": false,
+    "dismissal": "run out (Jagpreet B / Vishal D)"
+   }
+  },
+  {
+   "name": "Asad Naqvi",
+   "playerId": "asad-naqvi",
+   "batted": true,
+   "bowled": false,
+   "bat": {
+    "pos": 3,
+    "runs": 10,
+    "balls": 10,
+    "fours": 0,
+    "sixes": 0,
+    "notOut": false,
+    "dismissal": "run out (Vishal D / Shubh C)"
+   }
+  },
+  {
+   "name": "Shayan Amin",
+   "playerId": "shayan-amin",
+   "batted": true,
+   "bowled": false,
+   "bat": {
+    "pos": 4,
+    "runs": 17,
+    "balls": 20,
+    "fours": 0,
+    "sixes": 0,
+    "notOut": false,
+    "dismissal": "run out (Jagpreet B / Vishal D)"
+   }
+  },
+  {
+   "name": "Aditya Peri",
+   "playerId": "aditya-peri",
+   "batted": true,
+   "bowled": false,
+   "bat": {
+    "pos": 5,
+    "runs": 14,
+    "balls": 13,
+    "fours": 0,
+    "sixes": 0,
+    "notOut": true,
+    "dismissal": ""
+   }
+  },
+  {
+   "name": "Rana Mulhim Nadeem",
+   "playerId": "rana-mulhim-nadeem",
+   "batted": true,
+   "bowled": true,
+   "bat": {
+    "pos": 6,
+    "runs": 4,
+    "balls": 2,
+    "fours": 0,
+    "sixes": 0,
+    "notOut": false,
+    "dismissal": "mankaded (Jagpreet B)"
+   },
+   "bowl": {
+    "overs": "1",
+    "balls": 6,
+    "maidens": 0,
+    "runs": 7,
+    "wickets": 0,
+    "wides": 1,
+    "noballs": 0,
+    "dots": 0
+   }
+  },
+  {
+   "name": "Hritik Kumar Advani",
+   "playerId": "hritik-kumar-advani",
+   "batted": true,
+   "bowled": false,
+   "bat": {
+    "pos": 7,
+    "runs": 1,
+    "balls": 2,
+    "fours": 0,
+    "sixes": 0,
+    "notOut": true,
+    "dismissal": ""
+   }
+  },
+  {
+   "name": "Rajat Kumar Sinha",
+   "playerId": "rajat-kumar-sinha",
+   "batted": false,
+   "bowled": true,
+   "bowl": {
+    "overs": "3",
+    "balls": 18,
+    "maidens": 1,
+    "runs": 7,
+    "wickets": 2,
+    "wides": 0,
+    "noballs": 0,
+    "dots": 0
+   }
+  },
+  {
+   "name": "Alston D'Mello",
+   "playerId": "alston-d-mello",
+   "batted": false,
+   "bowled": true,
+   "bowl": {
+    "overs": "2",
+    "balls": 12,
+    "maidens": 0,
+    "runs": 15,
+    "wickets": 0,
+    "wides": 0,
+    "noballs": 0,
+    "dots": 0
+   }
+  },
+  {
+   "name": "Ayush Aran",
+   "playerId": "ayush-aran",
+   "batted": false,
+   "bowled": true,
+   "bowl": {
+    "overs": "2",
+    "balls": 12,
+    "maidens": 0,
+    "runs": 11,
+    "wickets": 1,
+    "wides": 3,
+    "noballs": 1,
+    "dots": 0
+   }
+  },
+  {
+   "name": "Vansh Tyagi",
+   "playerId": "vansh-tyagi",
+   "batted": false,
+   "bowled": true,
+   "bowl": {
+    "overs": "1",
+    "balls": 6,
+    "maidens": 0,
+    "runs": 11,
+    "wickets": 0,
+    "wides": 2,
+    "noballs": 1,
+    "dots": 0
+   }
+  },
+  {
+   "name": "Vishal Radhakrishnan",
+   "playerId": "vishal-radhakrishnan",
+   "batted": false,
+   "bowled": true,
+   "bowl": {
+    "overs": "2.5",
+    "balls": 17,
+    "maidens": 0,
+    "runs": 24,
+    "wickets": 1,
+    "wides": 1,
+    "noballs": 0,
+    "dots": 0
+   }
+  }
+ ]
+}

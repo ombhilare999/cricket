@@ -1,0 +1,66 @@
+Mississauga Cricket League
+26-27 Super 90 Winter Indoor League - S90-Division 3
+
+Match:True Blue Falcons vs Toronto Galacticos
+Toss:Toronto Galacticos won the toss and elected to bowl
+Played At:Mattamy Dome Pitch3
+Total:True Blue Falcons  154/10 (14 Overs)
+Toronto Galacticos  156/9 (13.4 Overs)
+Date:11/21/2026 10:00 PM
+Result:Toronto Galacticos won by 1 Wicket
+
+True Blue Falcons - 1
+S.No	Batsman	How Out	Runs	Balls	Mins	4s	6s	SR
+1	Chirag Sethi	ct (Khanjan G)     Arun R	2	3		0	0	66.67
+2	Hardik Manchanda	ct (Khanjan G)     Arun R	14	12		0	1	116.67
+3	Omkar Bhilare	ct (Love G)     Arun R	16	6		1	2	266.67
+4	Alston D'Mello	b     Khanjan G	3	4		0	0	75.00
+5	Shayan Amin	b     Khanjan G	54	30		0	5	180.00
+6	Jaideep Bajwa	b     AMAN B	22	16		0	2	137.50
+7	Rana Mulhim Nadeem	ct (AMAN B)     Vishal J	5	4		0	0	125.00
+8	Vivek Chauhan	ro     AMAN B	10	4		0	1	250.00
+9	Hritik Kumar Advani	ro     AMAN B	4	3		0	0	133.33
+10	Dhruv Sardana	ct (Khanjan G)     Ajay S	6	2		0	1	300.00
+11	Ayush Aran*	   	0	0		0	0	0.00
+12	Zohaib Hassan	   	0	0		0	0	0.00
+Extras:(nb  0,wd  4,b  12,lb  2)	18
+Total:	154
+
+S.No	Bowler	Overs	Mdns	Runs	Wkts	Wides	No Balls	Ave
+1	AMAN BAIDWAN	3	0	26	1	0	0	8.67
+2	Arun Raghunath	2	0	21	3	0	0	10.50
+3	Khanjan Ganatra	3	0	27	2	0	0	9.00
+4	Love Goraya	2	0	10	0	0	0	5.00
+5	Bhumik Dedhia	1	0	18	0	0	0	18.00
+6	DHRUV RANA	1	0	9	0	0	0	9.00
+7	Vishal Joshi	1	0	11	1	0	0	11.00
+8	Ajay Sharma	1	0	18	1	4	0	18.00
+Fall Of Wickets:
+13 - 1 (Chirag S, Over 1.1), 39 - 2 (Omkar B, Over 3.2), 41 - 3 (Hardik M, Over 3.4), 46 - 4 (Alston D, Over 4.6), 100 - 5 (Jaideep B, Over 9.6), 122 - 6 (Rana Mulhim N, Over 11.6), 132 - 7 (Shayan A, Over 12.4), 137 - 8 (Hritik Kumar A, Over 13.1), 145 - 9 (Vivek C, Over 13.4), 154 - 10 (Dhruv S, Over 13.6),
+
+Toronto Galacticos - 1
+S.No	Batsman	How Out	Runs	Balls	Mins	4s	6s	SR
+1	Avii Samra	b     Vivek C	16	12		2	1	133.33
+2	Rutvik Boudhankar	b     Ayush A	5	11		0	0	45.45
+3	Sid Chande	ct (Shayan A)     Hritik Kumar A	54	27		2	4	200.00
+4	Noothan YV	ro     Hardik M	7	4		0	1	175.00
+5	Vishal Joshi	b     Zohaib H	0	1		0	0	0.00
+6	Bhumik Dedhia	ct (Zohaib H)     Zohaib H	24	13		0	2	184.62
+7	Khanjan Ganatra	b     Zohaib H	0	1		0	0	0.00
+8	Love Goraya	st (Hardik M)     Omkar B	24	11		1	2	218.18
+9	Arun Raghunath	ro     Ayush A	3	3		0	0	100.00
+10	AMAN BAIDWAN*	   	2	3		0	0	66.67
+11	Ajay Sharma*	   	0	0		0	0	0.00
+12	DHRUV RANA	   	0	0		0	0	0.00
+Extras:(nb  4,wd  0,b  17,lb  0)	21
+Total:	156
+
+S.No	Bowler	Overs	Mdns	Runs	Wkts	Wides	No Balls	Ave
+1	Rana Mulhim Nadeem	2	0	28	0	0	1	14.00
+2	Vivek Chauhan	3	0	33	1	0	0	11.00
+3	Hritik Kumar Advani	2	0	12	1	0	1	6.00
+4	Ayush Aran	2.4	0	21	1	0	0	7.88
+5	Zohaib Hassan	3	0	31	3	0	1	10.33
+6	Omkar Bhilare	1	0	14	1	0	1	14.00
+Fall Of Wickets:
+24 - 1 (Avii S, Over 1.6), 50 - 2 (Rutvik B, Over 4.4), 62 - 3 (Noothan Y, Over 5.3), 62 - 4 (Vishal J, Over 5.4), 124 - 5 (Bhumik D, Over 10.2), 124 - 6 (Khanjan G, Over 10.3), 138 - 7 (Sid C, Over 11.5), 152 - 8 (Love G, Over 12.6), 154 - 9 (Arun R, Over 13.3),

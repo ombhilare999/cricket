@@ -54,6 +54,7 @@ A match is added only if:
 |---|---|
 | A player fielded but neither batted nor bowled, and is missing from the card | Add `"extraPlayers": ["player-id"]` to that match's file in `data/matches/` |
 | Wrong date | Add `"dateOverride": "2026-06-14"` to the match file |
+| No cricclubs.com link or PDF, only the scorecard text | Add `data/matches/<league>-pasted-<date>-<opponent>.json` with `"source": "pasted"` (same player format), keep the pasted text in `data/raw/`, then `npm run build-season`. Names must still match the roster exactly. |
 | Roster or tier change | Edit `data/players.json` (`tier`: `full`, `half` or `none`) |
 | Player only fielded, at the time of adding | Tick them under *Also played* on the admin page before saving |
 | Parser improved and you want to re-read old matches | `node scripts/ingest.mjs --url <link> --reparse` re-reads the raw page saved in `data/raw/` |

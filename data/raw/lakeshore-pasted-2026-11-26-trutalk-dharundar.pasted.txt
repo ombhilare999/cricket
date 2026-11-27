@@ -1,0 +1,63 @@
+Lakeshore Cricket League
+T12 LCL Winter Season 2026-27 - Maple Division 2026-27
+
+Match:True Blue Falcons vs Trutalk Dharundar
+Toss:Trutalk Dharundar won the toss and elected to bowl
+Played At:Milton Sports Dome Field 4
+Total:True Blue Falcons  73/5 (12 Overs)
+Trutalk Dharundar  77/5 (11.5 Overs)
+Date:11/26/2026 10:15 PM
+Result:Trutalk Dharundar won by 5 Wickets
+
+True Blue Falcons - 1
+S.No	Batsman	How Out	Runs	Balls	Mins	4s	6s	SR
+1	Chirag Sethi	b     Jishnu S	8	14		0	0	57.14
+2	Dhruv Sardana	ro (Jagpreet B)     Vishal D	2	13		0	0	15.38
+3	Asad Naqvi	ro (Vishal D)     Shubh C	10	10		0	0	100.00
+4	Shayan Amin	ro (Jagpreet B)     Vishal D	17	20		0	0	85.00
+5	Aditya Peri*	   	14	13		0	0	107.69
+6	Rana Mulhim Nadeem	mk     Jagpreet B	4	2		0	0	200.00
+7	Hritik Kumar Advani*	   	1	2		0	0	50.00
+8	Rajat Kumar Sinha	   	0	0		0	0	0.00
+9	Alston D'Mello	   	0	0		0	0	0.00
+10	Ayush Aran	   	0	0		0	0	0.00
+11	Vansh Tyagi	   	0	0		0	0	0.00
+12	Vishal Radhakrishnan	   	0	0		0	0	0.00
+Extras:(nb  2,wd  12,b  2,lb  1)	17
+Total:	73
+
+S.No	Bowler	Overs	Mdns	Runs	Wkts	Wides	No Balls	Ave
+1	Jishnu Singh Bal	3	0	10	1	1	0	3.33
+2	Porush Punj	3	0	5	0	0	0	1.67
+3	Rajat Gujral	1	0	9	0	5	0	9.00
+4	Shubh Chauhan	1	0	14	0	5	1	14.00
+5	Bhavesh Sharma	2	0	15	0	0	0	7.50
+6	Jagpreet Bhinder	2	0	17	0	1	1	8.50
+Fall Of Wickets:
+11 - 1 (Chirag S, Over 4.2), 14 - 2 (Dhruv S, Over 4.4), 32 - 3 (Asad N, Over 7.4), 63 - 4 (Shayan A, Over 10.4), 69 - 5 (Rana Mulhim N, Over 11.3),
+
+Trutalk Dharundar - 1
+S.No	Batsman	How Out	Runs	Balls	Mins	4s	6s	SR
+1	Porush Punj	ct (Aditya P)     Ayush A	2	3		0	0	66.67
+2	Bhavesh Sharma	b     Rajat K	0	1		0	0	0.00
+3	Jishnu Singh Bal	b     Rajat K	27	26		0	2	103.85
+4	Vishal Duhan	ro (Shayan A)     Hritik Kumar A	10	20		0	0	50.00
+5	Jagpreet Bhinder	b     Vishal R	1	3		0	0	33.33
+6	Rajat Gujral*	   	16	12		0	2	133.33
+7	Shubh Chauhan*	   	10	8		1	0	125.00
+8	Bharat Sawhney	   	0	0		0	0	0.00
+9	Chhaviraj Siddhu	   	0	0		0	0	0.00
+10	Danish Chaudhary	   	0	0		0	0	0.00
+11	Nikhil Bhalla	   	0	0		0	0	0.00
+Extras:(nb  2,wd  7,b  0,lb  2)	11
+Total:	77
+
+S.No	Bowler	Overs	Mdns	Runs	Wkts	Wides	No Balls	Ave
+1	Rajat Kumar Sinha	3	1	7	2	0	0	2.33
+2	Ayush Aran	2	0	11	1	3	1	5.50
+3	Vansh Tyagi	1	0	11	0	2	1	11.00
+4	Alston D'Mello	2	0	15	0	0	0	7.50
+5	Vishal Radhakrishnan	2.5	0	24	1	1	0	8.47
+6	Rana Mulhim Nadeem	1	0	7	0	1	0	7.00
+Fall Of Wickets:
+2 - 1 (Bhavesh S, Over 0.3), 2 - 2 (Porush P, Over 1.1), 35 - 3 (Vishal D, Over 6.2), 38 - 4 (Jagpreet B, Over 6.6), 48 - 5 (Jishnu S, Over 8.4),

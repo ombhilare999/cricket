@@ -1,0 +1,255 @@
+{
+ "id": "mississaugacricketleague-pasted-2026-11-21-toronto-galacticos",
+ "matchId": null,
+ "clubId": null,
+ "league": "MississaugaCricketLeague",
+ "tournament": "mcl",
+ "scorecardUrl": null,
+ "parsedAt": "2026-11-27T15:44:49.589Z",
+ "source": "pasted",
+ "title": "True Blue Falcons vs Toronto Galacticos | 26-27 Super 90 Winter Indoor League - S90-Division 3",
+ "date": "2026-11-21",
+ "teams": [
+  "True Blue Falcons",
+  "Toronto Galacticos"
+ ],
+ "opponent": "Toronto Galacticos",
+ "result": "Toronto Galacticos won by 1 Wicket",
+ "notes": [
+  "Added from pasted scorecard text (no cricclubs.com link available).",
+  "Ayush Aran was not out at the non-striker's end without facing a ball; counted as a batting opportunity."
+ ],
+ "players": [
+  {
+   "name": "Chirag Sethi",
+   "playerId": "chirag-sethi",
+   "batted": true,
+   "bowled": false,
+   "bat": {
+    "pos": 1,
+    "runs": 2,
+    "balls": 3,
+    "fours": 0,
+    "sixes": 0,
+    "notOut": false,
+    "dismissal": "c Khanjan G b Arun R"
+   }
+  },
+  {
+   "name": "Hardik Manchanda",
+   "playerId": "hardik-manchanda",
+   "batted": true,
+   "bowled": false,
+   "bat": {
+    "pos": 2,
+    "runs": 14,
+    "balls": 12,
+    "fours": 0,
+    "sixes": 1,
+    "notOut": false,
+    "dismissal": "c Khanjan G b Arun R"
+   }
+  },
+  {
+   "name": "Omkar Bhilare",
+   "playerId": "omkar-bhilare",
+   "batted": true,
+   "bowled": true,
+   "bat": {
+    "pos": 3,
+    "runs": 16,
+    "balls": 6,
+    "fours": 1,
+    "sixes": 2,
+    "notOut": false,
+    "dismissal": "c Love G b Arun R"
+   },
+   "bowl": {
+    "overs": "1",
+    "balls": 6,
+    "maidens": 0,
+    "runs": 14,
+    "wickets": 1,
+    "wides": 0,
+    "noballs": 1,
+    "dots": 0
+   }
+  },
+  {
+   "name": "Alston D'Mello",
+   "playerId": "alston-d-mello",
+   "batted": true,
+   "bowled": false,
+   "bat": {
+    "pos": 4,
+    "runs": 3,
+    "balls": 4,
+    "fours": 0,
+    "sixes": 0,
+    "notOut": false,
+    "dismissal": "b Khanjan G"
+   }
+  },
+  {
+   "name": "Shayan Amin",
+   "playerId": "shayan-amin",
+   "batted": true,
+   "bowled": false,
+   "bat": {
+    "pos": 5,
+    "runs": 54,
+    "balls": 30,
+    "fours": 0,
+    "sixes": 5,
+    "notOut": false,
+    "dismissal": "b Khanjan G"
+   }
+  },
+  {
+   "name": "Jaideep Bajwa",
+   "playerId": "jaideep-bajwa",
+   "batted": true,
+   "bowled": false,
+   "bat": {
+    "pos": 6,
+    "runs": 22,
+    "balls": 16,
+    "fours": 0,
+    "sixes": 2,
+    "notOut": false,
+    "dismissal": "b AMAN B"
+   }
+  },
+  {
+   "name": "Rana Mulhim Nadeem",
+   "playerId": "rana-mulhim-nadeem",
+   "batted": true,
+   "bowled": true,
+   "bat": {
+    "pos": 7,
+    "runs": 5,
+    "balls": 4,
+    "fours": 0,
+    "sixes": 0,
+    "notOut": false,
+    "dismissal": "c AMAN B b Vishal J"
+   },
+   "bowl": {
+    "overs": "2",
+    "balls": 12,
+    "maidens": 0,
+    "runs": 28,
+    "wickets": 0,
+    "wides": 0,
+    "noballs": 1,
+    "dots": 0
+   }
+  },
+  {
+   "name": "Vivek Chauhan",
+   "playerId": "vivek-chauhan",
+   "batted": true,
+   "bowled": true,
+   "bat": {
+    "pos": 8,
+    "runs": 10,
+    "balls": 4,
+    "fours": 0,
+    "sixes": 1,
+    "notOut": false,
+    "dismissal": "run out (AMAN B)"
+   },
+   "bowl": {
+    "overs": "3",
+    "balls": 18,
+    "maidens": 0,
+    "runs": 33,
+    "wickets": 1,
+    "wides": 0,
+    "noballs": 0,
+    "dots": 0
+   }
+  },
+  {
+   "name": "Hritik Kumar Advani",
+   "playerId": "hritik-kumar-advani",
+   "batted": true,
+   "bowled": true,
+   "bat": {
+    "pos": 9,
+    "runs": 4,
+    "balls": 3,
+    "fours": 0,
+    "sixes": 0,
+    "notOut": false,
+    "dismissal": "run out (AMAN B)"
+   },
+   "bowl": {
+    "overs": "2",
+    "balls": 12,
+    "maidens": 0,
+    "runs": 12,
+    "wickets": 1,
+    "wides": 0,
+    "noballs": 1,
+    "dots": 0
+   }
+  },
+  {
+   "name": "Dhruv Sardana",
+   "playerId": "dhruv-sardana",
+   "batted": true,
+   "bowled": false,
+   "bat": {
+    "pos": 10,
+    "runs": 6,
+    "balls": 2,
+    "fours": 0,
+    "sixes": 1,
+    "notOut": false,
+    "dismissal": "c Khanjan G b Ajay S"
+   }
+  },
+  {
+   "name": "Ayush Aran",
+   "playerId": "ayush-aran",
+   "batted": true,
+   "bowled": true,
+   "bat": {
+    "pos": 11,
+    "runs": 0,
+    "balls": 0,
+    "fours": 0,
+    "sixes": 0,
+    "notOut": true,
+    "dismissal": ""
+   },
+   "bowl": {
+    "overs": "2.4",
+    "balls": 16,
+    "maidens": 0,
+    "runs": 21,
+    "wickets": 1,
+    "wides": 0,
+    "noballs": 0,
+    "dots": 0
+   }
+  },
+  {
+   "name": "Zohaib Hassan",
+   "playerId": "zohaib-hassan",
+   "batted": false,
+   "bowled": true,
+   "bowl": {
+    "overs": "3",
+    "balls": 18,
+    "maidens": 0,
+    "runs": 31,
+    "wickets": 3,
+    "wides": 0,
+    "noballs": 1,
+    "dots": 0
+   }
+  }
+ ]
+}

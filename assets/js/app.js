@@ -355,8 +355,8 @@
         '<div><small>Top bat</small>' + (topBat ? who(topBat) + ' · <b class="num">' + topBat.bat.runs + (topBat.bat.notOut ? '*' : '') + '</b> (' + topBat.bat.balls + ')' : '–') + '</div>' +
         '<div><small>Top bowl</small>' + (topBowl ? who(topBowl) + ' · <b class="num">' + topBowl.bowl.wickets + '/' + topBowl.bowl.runs + '</b> (' + esc(topBowl.bowl.overs) + ')' : '–') + '</div>' +
         '</div>' +
-        '<div class="links"><span class="muted">' + new Set(ours.map((r) => r.playerId || r.name)).size + ' players</span>' +
-        '<a href="' + esc(m.scorecardUrl) + '" target="_blank" rel="noopener">Scorecard ↗</a></div>' +
+        '<div class="links"><span class="muted">' + new Set(ours.map((r) => r.playerId || r.name)).size + ' players' + (m.source === 'pasted' ? ' · pasted scorecard' : '') + '</span>' +
+        (m.scorecardUrl ? '<a href="' + esc(m.scorecardUrl) + '" target="_blank" rel="noopener">Scorecard ↗</a>' : '') + '</div>' +
         '</article>';
     }).join('');
   }
